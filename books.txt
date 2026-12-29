@@ -1,4 +1,3 @@
 heading 1 = "Rich dad , Poor dad"
 heading 2 = "Mahabharat"
 heading 3 = "Ramayana"
-heading 4 = "ekadashi"
